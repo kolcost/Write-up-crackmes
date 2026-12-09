@@ -16,6 +16,8 @@ Here is a list of the challenges I have documented so far. All of them were solv
 
 **[Crack ID & Password](https://crackmes.one/crackme/6afe53bfc0ad374eab0819a2)** (x86-64, Windows, Difficulty: 3.0)
 
+**[DemoMyLib](https://crackmes.one/crackme/6afccd9b5fa39ab0d4ac24e0)** (x86-64, Windows, Difficulty: 3.0)
+
 ## Tools Used
 
 I try to stick to the standard, industry-used toolset:
